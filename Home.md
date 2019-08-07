@@ -1,0 +1,1 @@
+L'extension pour Chrome "allow control allow origin" ne fonctionne plus avec Chrome 76
